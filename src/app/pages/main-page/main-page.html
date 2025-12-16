@@ -12,9 +12,9 @@
 
 <blog />
 
-<filtros />
+<filtros (filtroSeleccionado)="filtro.set($event.toString())" [categorias]="categorias()" />
 
-<posts [posts]="postsResource.value() ?? []"></posts>
+<posts [posts]="postsResource.value() ?? []" [filtros]="filtro()"></posts>
 
 
 

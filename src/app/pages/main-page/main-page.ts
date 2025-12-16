@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { MenuBarComponent } from "../../components/menu-bar/menu-bar.component";
 import { HeroComponent } from '../../components/hero/hero.component';
 import { BlogComponent } from "../../components/blog/blog.component";
@@ -20,10 +20,26 @@ export class MainPage {
 
   private postsService = inject(PostsService);
 
+  public filtro = signal<string>('All');
+
   postsResource = rxResource({
     stream: () => {
       return this.postsService.consultarPosts();
     },
+  });
+
+  categorias = computed(() => {
+    const posts = this.postsResource.value();
+
+    if (!posts?.length) return ['All'];
+
+    const categorias = Array.from(
+      new Set(
+        posts.map(post => post.category).filter(Boolean)
+      )
+    );
+
+    return ['All', ...categorias];
   });
 
 

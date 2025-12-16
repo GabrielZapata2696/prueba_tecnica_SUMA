@@ -15,7 +15,7 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1rem;
   place-items: center;
   justify-items: center;
@@ -43,6 +43,7 @@
   height: 200px;
   border-radius: 10px;
   margin-top: 0.5rem;
+  object-fit: cover;
 }
 
 .tag {
@@ -57,6 +58,7 @@
 
 .titulo {
   font-size: 1rem;
+  font-weight: bold;
   margin: 0.5rem 0 0;
   color: #1b2945;
 }

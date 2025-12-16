@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input, output, signal } from '@angular/core';
 
 @Component({
   selector: 'filtros',
@@ -8,14 +8,13 @@ import { Component } from '@angular/core';
 })
 export class FiltrosComponent {
 
-  filtros = [
-    { id: 1, titulo: 'Building Wealth Juntos' },
-    { id: 2, titulo: 'Education and Job Market' },
-    { id: 3, titulo: 'Investments' },
-    { id: 4, titulo: 'Money Management' },
-    { id: 5, titulo: 'Money Talks' },
-    { id: 6, titulo: 'Money Talks' },
-    { id: 7, titulo: 'Save Money' },
-    { id: 8, titulo: 'Side-Chambitas' },
-  ]
+
+  filtroSeleccionado = output<string>();
+
+  categorias = input<string[]>()
+
+  seleccionar(filtro: string){
+    this.filtroSeleccionado.emit(filtro)
+  }
+
 }

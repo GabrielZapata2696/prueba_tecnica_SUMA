@@ -8,17 +8,16 @@ import { Post } from '../interfaces/posts.interfaces';
   providedIn: 'root',
 })
 export class PostsService {
-  private readonly API_URL = environment.apiUrl;
+  private readonly API_URL = '/.netlify/functions/posts-proxy';
   private http = inject(HttpClient);
 
 
    consultarPosts(): Observable<Post[]> {
-    return this.http.get<Post[]>(`${this.API_URL}/posts`)
+
+    return this.http.get<Post[]>(`${this.API_URL}`)
       .pipe(
         map(response => {
-          console.log(response)
           if (response.length === 0) return [];
-          console.log(response)
           return response;
         }),
         catchError(error => {

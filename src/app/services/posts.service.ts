@@ -8,13 +8,13 @@ import { Post } from '../interfaces/posts.interfaces';
   providedIn: 'root',
 })
 export class PostsService {
-  private readonly API_URL = '/.netlify/functions/posts-proxy';
+  private readonly API_URL = environment.apiUrl; // para dev proxy por CORS
+  //private readonly API_URL = '/.netlify/functions/posts-proxy'; // para subir a prd en netlify
   private http = inject(HttpClient);
 
 
    consultarPosts(): Observable<Post[]> {
-
-    return this.http.get<Post[]>(`${this.API_URL}`)
+    return this.http.get<Post[]>(`${this.API_URL}/posts`)
       .pipe(
         map(response => {
           if (response.length === 0) return [];
@@ -26,6 +26,6 @@ export class PostsService {
         }),
       );
   }
-
-
 }
+
+

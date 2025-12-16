@@ -1,4 +1,4 @@
 [build]
   command = "ng build"
-  publish = "dist/prueba-tecnica"
+  publish = "dist/prueba-tecnica/browser"
   functions = "netlify/functions"

@@ -1,0 +1,49 @@
+.filtros-container {
+  display: flex;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  background: #e9f4fb;
+  justify-content: center;
+  align-items: center;
+}
+
+.chip-filtros:hover{
+  background-color: #cfcfcf;
+}
+
+
+.filtros {
+  display: flex;
+  max-width: 1200px;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.chip-filtros {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem 0.5rem;
+  border-radius: 999px;
+  font-family: "Work Sans", Segoe UI;
+  font-weight: 700;
+  font-size: 14px;
+
+  background: #fff;
+  border: 0.5px solid rgba(17, 17, 17, 0.06);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+
+@media (max-width: 768px) {
+  .filtros {
+    justify-content: start;
+    overflow-x: auto;
+    padding: 0 1rem;
+  }
+}

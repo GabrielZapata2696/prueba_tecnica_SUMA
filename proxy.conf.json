@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://dashboard.qa.reelit.ninja",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

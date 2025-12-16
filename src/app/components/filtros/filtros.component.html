@@ -1,0 +1,14 @@
+
+<!-- chips de temas -->
+
+<div class="filtros-container">
+  <div class="filtros ">
+    <button class="chip-filtros"> All </button>
+    @for (filtro of filtros; track $index) {
+
+    <button class="chip-filtros"> {{filtro.titulo}} </button>
+    }
+
+  </div>
+
+</div>

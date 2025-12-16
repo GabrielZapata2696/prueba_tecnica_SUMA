@@ -1,0 +1,113 @@
+.correo-section {
+  background-color: #2a3651;
+  width: 100%;
+  position: relative;
+  padding: 0.5rem 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.newsletter-box {
+  padding: 4rem 2rem 4rem;
+  max-width: 1200px;
+  margin: 4rem auto;
+  color: white;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.megaphone {
+  position: absolute;
+  top: 3rem;
+  width: 180px;
+  height: auto;
+  z-index: 1;
+}
+
+.megaphone.left {
+  left: 0.3rem;
+}
+
+.megaphone.right {
+  right: 0.3rem;
+}
+
+.newsletter-title {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.newsletter-paragraph {
+  font-family: "Work Sans", sans-serif;
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.email-form {
+  display: flex;
+  max-width: 700px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.email-input {
+  flex: 1;
+  border: none;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-family: "Work Sans", sans-serif;
+  border-radius: 999px 0 0 999px;
+  outline: none;
+}
+
+.email-button {
+  background-color: #f3bf3f;
+  color: #2a3651;
+  border: none;
+  padding: 1rem 3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: "Work Sans", sans-serif;
+  border-radius: 0 999px 999px 0;
+  cursor: pointer;
+  border-radius: 999px;
+  transition: background 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .newsletter-box {
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+  }
+
+  .newsletter-title {
+    font-size: 1.8rem;
+  }
+
+  .email-form {
+    flex-direction: column;
+    border-radius: 1rem;
+  }
+
+  .email-input,
+  .email-button {
+    border-radius: 0;
+    width: 100%;
+  }
+
+  .email-button {
+    border-radius: 0 0 1rem 1rem;
+  }
+
+  .megaphone {
+    display: none;
+  }
+}
